@@ -1,4 +1,6 @@
-Welcome to the Tachometer_CNY70 wiki!  Here are some photos that demonstrate my build.  It isn't necessary to mount the CNY70 as shown here but it does make it more robust and easier to manage.
+Welcome to the Tachometer_CNY70 wiki!
+
+Here are some photos that demonstrate my build.  It isn't necessary to mount the CNY70 as shown here but it does make it more robust and easier to manage.
 
 ![CNY70 and circuit mounted on a small board](http://4.bp.blogspot.com/-acSHXfvUqq4/VW3ckyPrZ5I/AAAAAAAAG_Q/LmdcmDPEhro/s1600/CNY70%2B_sensor_mounted.jpg)
 
