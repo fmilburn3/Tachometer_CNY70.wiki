@@ -2,7 +2,7 @@ Welcome to the Tachometer_CNY70 wiki!  Here are some photos that demonstrate my 
 
 ![CNY70 and circuit mounted on a small board](http://4.bp.blogspot.com/-acSHXfvUqq4/VW3ckyPrZ5I/AAAAAAAAG_Q/LmdcmDPEhro/s1600/CNY70%2B_sensor_mounted.jpg)
 
-The fan has a white paper half circle glued to the rotor to serve as a reflector for the sensor.
+For demonstration, a white paper half circle has been glued to the rotor of this small fan to serve as a reflector for the sensor.
 
 ![Small fan with white paper half circle target glued to rotor](http://2.bp.blogspot.com/-pAwmLTMz56Y/VW3cpI5pFzI/AAAAAAAAG_Y/JN0WO6lg_dI/s1600/fan_with_reflector.jpg)
 
